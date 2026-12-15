@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maintainer-brief"
+version = "0.1.0"
+description = "Generate a weekly maintainer brief (Markdown) for a GitHub repository: stale issues, PRs waiting longest, unlabeled issues, release cadence."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jackson Ma" }]
+keywords = ["github", "maintainer", "issues", "pull-requests", "releases", "markdown", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Bug Tracking",
+]
+dependencies = []
+
+[project.scripts]
+maintainer-brief = "maintainer_brief.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Jacksonx01/maintainer-brief"
+Issues = "https://github.com/Jacksonx01/maintainer-brief/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
