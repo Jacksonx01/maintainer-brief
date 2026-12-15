@@ -1,0 +1,141 @@
+{
+    "issues": [
+        {
+            "created_at": "2026-10-20T09:12:00Z",
+            "labels": [
+                {
+                    "name": "bug"
+                }
+            ],
+            "number": 3,
+            "state": "open",
+            "title": "Cue breaks inside a quoted phrase",
+            "updated_at": "2026-10-28T14:03:00Z",
+            "user": {
+                "login": "mei-dev"
+            }
+        },
+        {
+            "created_at": "2026-11-02T11:40:00Z",
+            "labels": [
+                {
+                    "name": "enhancement"
+                }
+            ],
+            "number": 7,
+            "state": "open",
+            "title": "Support ASS export with safe-area style",
+            "updated_at": "2026-11-30T08:15:00Z",
+            "user": {
+                "login": "kenji"
+            }
+        },
+        {
+            "created_at": "2026-12-12T16:22:00Z",
+            "labels": [],
+            "number": 11,
+            "state": "open",
+            "title": "How do I measure my speaking rate?",
+            "updated_at": "2026-12-12T16:22:00Z",
+            "user": {
+                "login": "newcreator"
+            }
+        },
+        {
+            "created_at": "2026-12-14T10:05:00Z",
+            "labels": [],
+            "number": 12,
+            "state": "open",
+            "title": "VTT output missing cue identifiers on some players",
+            "updated_at": "2026-12-14T18:41:00Z",
+            "user": {
+                "login": "mei-dev"
+            }
+        },
+        {
+            "created_at": "2026-10-25T07:30:00Z",
+            "labels": [
+                {
+                    "name": "bug"
+                }
+            ],
+            "number": 5,
+            "state": "closed",
+            "title": "Decimal numbers get split across cues",
+            "updated_at": "2026-11-01T09:00:00Z",
+            "user": {
+                "login": "kenji"
+            }
+        }
+    ],
+    "pulls": [
+        {
+            "created_at": "2026-11-18T13:20:00Z",
+            "draft": false,
+            "labels": [
+                {
+                    "name": "enhancement"
+                }
+            ],
+            "number": 9,
+            "state": "open",
+            "title": "Add --keep protected phrases",
+            "updated_at": "2026-12-01T10:10:00Z",
+            "user": {
+                "login": "contributor-a"
+            }
+        },
+        {
+            "created_at": "2026-12-13T09:45:00Z",
+            "draft": false,
+            "labels": [
+                {
+                    "name": "documentation"
+                }
+            ],
+            "number": 13,
+            "state": "open",
+            "title": "Docs: clarify speaking-rate measurement",
+            "updated_at": "2026-12-13T09:45:00Z",
+            "user": {
+                "login": "contributor-b"
+            }
+        },
+        {
+            "created_at": "2026-12-10T15:00:00Z",
+            "draft": true,
+            "labels": [],
+            "number": 14,
+            "state": "open",
+            "title": "WIP: align cues against rough ASR SRT",
+            "updated_at": "2026-12-14T12:00:00Z",
+            "user": {
+                "login": "Jacksonx01"
+            }
+        }
+    ],
+    "releases": [
+        {
+            "created_at": "2026-12-15T08:00:00Z",
+            "draft": false,
+            "name": "koubo-cues 0.1.0",
+            "published_at": "2026-12-15T08:30:00Z",
+            "tag_name": "v0.1.0"
+        },
+        {
+            "created_at": "2026-11-20T08:00:00Z",
+            "draft": false,
+            "name": "koubo-cues 0.0.9",
+            "published_at": "2026-11-20T09:00:00Z",
+            "tag_name": "v0.0.9"
+        },
+        {
+            "created_at": "2026-12-14T08:00:00Z",
+            "draft": true,
+            "name": "unreleased",
+            "published_at": null,
+            "tag_name": "v0.2.0-draft"
+        }
+    ],
+    "repo": "Jacksonx01/koubo-cues"
+}
